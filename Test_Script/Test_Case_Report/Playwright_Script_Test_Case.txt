@@ -1,0 +1,600 @@
+
+Running 28 tests using 1 worker
+
+  x   1 Test_Script_JS_Code\GeneratedTest.spec.js:129:1 ΓÇ║ TC001 - Register account using valid email and required details (282ms)
+  x   2 Test_Script_JS_Code\GeneratedTest.spec.js:166:1 ΓÇ║ TC002 - Prevent registration with an already registered email (308ms)
+  x   3 Test_Script_JS_Code\GeneratedTest.spec.js:194:1 ΓÇ║ TC003 - Validate required fields during email registration (367ms)
+  x   4 Test_Script_JS_Code\GeneratedTest.spec.js:220:1 ΓÇ║ TC004 - Validate email format during registration (335ms)
+  x   5 Test_Script_JS_Code\GeneratedTest.spec.js:248:1 ΓÇ║ TC005 - Register with minimum allowed valid input lengths (317ms)
+  x   6 Test_Script_JS_Code\GeneratedTest.spec.js:276:1 ΓÇ║ TC006 - Reject registration when input exceeds maximum allowed field lengths (346ms)
+  x   7 Test_Script_JS_Code\GeneratedTest.spec.js:304:1 ΓÇ║ TC007 - Login with valid registered credentials (290ms)
+  x   8 Test_Script_JS_Code\GeneratedTest.spec.js:329:1 ΓÇ║ TC008 - Reject login with incorrect password (319ms)
+  x   9 Test_Script_JS_Code\GeneratedTest.spec.js:357:1 ΓÇ║ TC009 - Reject login with unregistered email (312ms)
+  x  10 Test_Script_JS_Code\GeneratedTest.spec.js:382:1 ΓÇ║ TC010 - Validate required fields during login (310ms)
+  x  11 Test_Script_JS_Code\GeneratedTest.spec.js:406:1 ΓÇ║ TC011 - Ensure password is masked on login screen (317ms)
+  x  12 Test_Script_JS_Code\GeneratedTest.spec.js:428:1 ΓÇ║ TC012 - Login using supported social login provider (323ms)
+  x  13 Test_Script_JS_Code\GeneratedTest.spec.js:462:1 ΓÇ║ TC013 - Handle social login cancellation by user (354ms)
+  x  14 Test_Script_JS_Code\GeneratedTest.spec.js:489:1 ΓÇ║ TC014 - Handle social login provider unavailability gracefully (289ms)
+  x  15 Test_Script_JS_Code\GeneratedTest.spec.js:513:1 ΓÇ║ TC015 - Update profile with valid information (357ms)
+  x  16 Test_Script_JS_Code\GeneratedTest.spec.js:542:1 ΓÇ║ TC016 - Validate mandatory and format rules during profile update (272ms)
+  x  17 Test_Script_JS_Code\GeneratedTest.spec.js:568:1 ΓÇ║ TC017 - Update profile using maximum allowed field lengths (237ms)
+  x  18 Test_Script_JS_Code\GeneratedTest.spec.js:596:1 ΓÇ║ TC018 - Recover password using registered email (258ms)
+  x  19 Test_Script_JS_Code\GeneratedTest.spec.js:633:1 ΓÇ║ TC019 - Reject password recovery request for unregistered email (221ms)
+  x  20 Test_Script_JS_Code\GeneratedTest.spec.js:654:1 ΓÇ║ TC020 - Handle email service failure during password recovery (237ms)
+  x  21 Test_Script_JS_Code\GeneratedTest.spec.js:681:1 ΓÇ║ TC021 - Validate password policy boundaries during reset (213ms)
+  x  22 Test_Script_JS_Code\GeneratedTest.spec.js:707:1 ΓÇ║ TC022 - Allow customer user to access customer-appropriate functions only (248ms)
+  x  23 Test_Script_JS_Code\GeneratedTest.spec.js:731:1 ΓÇ║ TC023 - Allow admin user to access admin-authorized functions (231ms)
+  x  24 Test_Script_JS_Code\GeneratedTest.spec.js:749:1 ΓÇ║ TC024 - Block customer from accessing admin-restricted URL directly (244ms)
+  x  25 Test_Script_JS_Code\GeneratedTest.spec.js:771:1 ΓÇ║ TC025 - Block unauthenticated user from accessing protected pages (250ms)
+  x  26 Test_Script_JS_Code\GeneratedTest.spec.js:796:1 ΓÇ║ TC026 - Invalidate active session after logout (274ms)
+  x  27 Test_Script_JS_Code\GeneratedTest.spec.js:820:1 ΓÇ║ TC027 - Display appropriate message for invalid or expired password reset link (255ms)
+  x  28 Test_Script_JS_Code\GeneratedTest.spec.js:844:1 ΓÇ║ TC028 - Retain user role permissions correctly across new login session (249ms)
+
+
+  1) Test_Script_JS_Code\GeneratedTest.spec.js:129:1 ΓÇ║ TC001 - Register account using valid email and required details 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      16 |
+      17 | async function navigateToRegistrationPage(page) {
+    > 18 |   await page.goto(BASE_URL);
+         |              ^
+      19 |   await page.locator('[data-testid="registration-link"]').click().catch(async () => {
+      20 |     await page.goto(`${BASE_URL}/register`).catch(async () => {
+      21 |       await page.goto(BASE_URL);
+        at navigateToRegistrationPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:18:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:136:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-a1d6e--email-and-required-details\error-context.md
+
+  2) Test_Script_JS_Code\GeneratedTest.spec.js:166:1 ΓÇ║ TC002 - Prevent registration with an already registered email 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      16 |
+      17 | async function navigateToRegistrationPage(page) {
+    > 18 |   await page.goto(BASE_URL);
+         |              ^
+      19 |   await page.locator('[data-testid="registration-link"]').click().catch(async () => {
+      20 |     await page.goto(`${BASE_URL}/register`).catch(async () => {
+      21 |       await page.goto(BASE_URL);
+        at navigateToRegistrationPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:18:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:173:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-f5b5b-an-already-registered-email\error-context.md
+
+  3) Test_Script_JS_Code\GeneratedTest.spec.js:194:1 ΓÇ║ TC003 - Validate required fields during email registration 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      16 |
+      17 | async function navigateToRegistrationPage(page) {
+    > 18 |   await page.goto(BASE_URL);
+         |              ^
+      19 |   await page.locator('[data-testid="registration-link"]').click().catch(async () => {
+      20 |     await page.goto(`${BASE_URL}/register`).catch(async () => {
+      21 |       await page.goto(BASE_URL);
+        at navigateToRegistrationPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:18:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:201:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-61497-s-during-email-registration\error-context.md
+
+  4) Test_Script_JS_Code\GeneratedTest.spec.js:220:1 ΓÇ║ TC004 - Validate email format during registration 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      16 |
+      17 | async function navigateToRegistrationPage(page) {
+    > 18 |   await page.goto(BASE_URL);
+         |              ^
+      19 |   await page.locator('[data-testid="registration-link"]').click().catch(async () => {
+      20 |     await page.goto(`${BASE_URL}/register`).catch(async () => {
+      21 |       await page.goto(BASE_URL);
+        at navigateToRegistrationPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:18:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:227:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-e0154--format-during-registration\error-context.md
+
+  5) Test_Script_JS_Code\GeneratedTest.spec.js:248:1 ΓÇ║ TC005 - Register with minimum allowed valid input lengths 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      16 |
+      17 | async function navigateToRegistrationPage(page) {
+    > 18 |   await page.goto(BASE_URL);
+         |              ^
+      19 |   await page.locator('[data-testid="registration-link"]').click().catch(async () => {
+      20 |     await page.goto(`${BASE_URL}/register`).catch(async () => {
+      21 |       await page.goto(BASE_URL);
+        at navigateToRegistrationPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:18:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:255:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-0fa27-allowed-valid-input-lengths\error-context.md
+
+  6) Test_Script_JS_Code\GeneratedTest.spec.js:276:1 ΓÇ║ TC006 - Reject registration when input exceeds maximum allowed field lengths 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      16 |
+      17 | async function navigateToRegistrationPage(page) {
+    > 18 |   await page.goto(BASE_URL);
+         |              ^
+      19 |   await page.locator('[data-testid="registration-link"]').click().catch(async () => {
+      20 |     await page.goto(`${BASE_URL}/register`).catch(async () => {
+      21 |       await page.goto(BASE_URL);
+        at navigateToRegistrationPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:18:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:283:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-29f1f-ximum-allowed-field-lengths\error-context.md
+
+  7) Test_Script_JS_Code\GeneratedTest.spec.js:304:1 ΓÇ║ TC007 - Login with valid registered credentials 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:311:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-f3c2f-alid-registered-credentials\error-context.md
+
+  8) Test_Script_JS_Code\GeneratedTest.spec.js:329:1 ΓÇ║ TC008 - Reject login with incorrect password 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:336:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-a045f-gin-with-incorrect-password\error-context.md
+
+  9) Test_Script_JS_Code\GeneratedTest.spec.js:357:1 ΓÇ║ TC009 - Reject login with unregistered email 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:364:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-70ef8-gin-with-unregistered-email\error-context.md
+
+  10) Test_Script_JS_Code\GeneratedTest.spec.js:382:1 ΓÇ║ TC010 - Validate required fields during login 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:389:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-7d898-equired-fields-during-login\error-context.md
+
+  11) Test_Script_JS_Code\GeneratedTest.spec.js:406:1 ΓÇ║ TC011 - Ensure password is masked on login screen 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:412:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-05262-d-is-masked-on-login-screen\error-context.md
+
+  12) Test_Script_JS_Code\GeneratedTest.spec.js:428:1 ΓÇ║ TC012 - Login using supported social login provider 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:435:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-deb48-orted-social-login-provider\error-context.md
+
+  13) Test_Script_JS_Code\GeneratedTest.spec.js:462:1 ΓÇ║ TC013 - Handle social login cancellation by user 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:468:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-5d585--login-cancellation-by-user\error-context.md
+
+  14) Test_Script_JS_Code\GeneratedTest.spec.js:489:1 ΓÇ║ TC014 - Handle social login provider unavailability gracefully 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:495:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-e3342-r-unavailability-gracefully\error-context.md
+
+  15) Test_Script_JS_Code\GeneratedTest.spec.js:513:1 ΓÇ║ TC015 - Update profile with valid information 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:519:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-7660b-file-with-valid-information\error-context.md
+
+  16) Test_Script_JS_Code\GeneratedTest.spec.js:542:1 ΓÇ║ TC016 - Validate mandatory and format rules during profile update 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:548:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-de744-rules-during-profile-update\error-context.md
+
+  17) Test_Script_JS_Code\GeneratedTest.spec.js:568:1 ΓÇ║ TC017 - Update profile using maximum allowed field lengths 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:574:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-7783a-ximum-allowed-field-lengths\error-context.md
+
+  18) Test_Script_JS_Code\GeneratedTest.spec.js:596:1 ΓÇ║ TC018 - Recover password using registered email 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:603:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-ca743-word-using-registered-email\error-context.md
+
+  19) Test_Script_JS_Code\GeneratedTest.spec.js:633:1 ΓÇ║ TC019 - Reject password recovery request for unregistered email 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      34 |
+      35 | async function navigateToForgotPasswordPage(page) {
+    > 36 |   await page.goto(BASE_URL);
+         |              ^
+      37 |   await page.locator('[data-testid="forgot-password-link"]').click().catch(async () => {
+      38 |     await page.goto(`${BASE_URL}/forgot-password`).catch(async () => {
+      39 |       await page.goto(BASE_URL);
+        at navigateToForgotPasswordPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:36:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:639:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-fea44-uest-for-unregistered-email\error-context.md
+
+  20) Test_Script_JS_Code\GeneratedTest.spec.js:654:1 ΓÇ║ TC020 - Handle email service failure during password recovery 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      34 |
+      35 | async function navigateToForgotPasswordPage(page) {
+    > 36 |   await page.goto(BASE_URL);
+         |              ^
+      37 |   await page.locator('[data-testid="forgot-password-link"]').click().catch(async () => {
+      38 |     await page.goto(`${BASE_URL}/forgot-password`).catch(async () => {
+      39 |       await page.goto(BASE_URL);
+        at navigateToForgotPasswordPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:36:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:660:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-87f53-re-during-password-recovery\error-context.md
+
+  21) Test_Script_JS_Code\GeneratedTest.spec.js:681:1 ΓÇ║ TC021 - Validate password policy boundaries during reset 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "/reset-password", waiting until "load"
+
+
+      686 |
+      687 |   // Open the password reset page using a valid recovery link
+    > 688 |   await page.goto(`${BASE_URL}/reset-password`);
+          |              ^
+      689 |
+      690 |   // Enter a new password below the minimum allowed policy requirement and submit
+      691 |   await page.locator('[data-testid="new-password"]').fill('123');
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:688:14
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-8a6f9-icy-boundaries-during-reset\error-context.md
+
+  22) Test_Script_JS_Code\GeneratedTest.spec.js:707:1 ΓÇ║ TC022 - Allow customer user to access customer-appropriate functions only 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:713:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-57966--appropriate-functions-only\error-context.md
+
+  23) Test_Script_JS_Code\GeneratedTest.spec.js:731:1 ΓÇ║ TC023 - Allow admin user to access admin-authorized functions 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:737:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-8fd04--admin-authorized-functions\error-context.md
+
+  24) Test_Script_JS_Code\GeneratedTest.spec.js:749:1 ΓÇ║ TC024 - Block customer from accessing admin-restricted URL directly 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:756:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-ddd92-min-restricted-URL-directly\error-context.md
+
+  25) Test_Script_JS_Code\GeneratedTest.spec.js:771:1 ΓÇ║ TC025 - Block unauthenticated user from accessing protected pages 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      12 |
+      13 | async function navigateToBase(page) {
+    > 14 |   await page.goto(BASE_URL);
+         |              ^
+      15 | }
+      16 |
+      17 | async function navigateToRegistrationPage(page) {
+        at navigateToBase (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:14:14)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:778:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-6c08f-m-accessing-protected-pages\error-context.md
+
+  26) Test_Script_JS_Code\GeneratedTest.spec.js:796:1 ΓÇ║ TC026 - Invalidate active session after logout 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:802:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-aaa53-active-session-after-logout\error-context.md
+
+  27) Test_Script_JS_Code\GeneratedTest.spec.js:820:1 ΓÇ║ TC027 - Display appropriate message for invalid or expired password reset link 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "/reset-password?token=invalid", waiting until "load"
+
+
+      825 |   // Open the password reset page using an invalid or expired recovery link
+      826 |   const resetLink = getStringValue(testData.reset_link, `${BASE_URL}/reset-password?token=invalid`);
+    > 827 |   await page.goto(resetLink.startsWith('http') ? resetLink : `${BASE_URL}/reset-password?token=invalid`);
+          |              ^
+      828 |
+      829 |   // Attempt to proceed with password reset
+      830 |   await page.locator('[data-testid="new-password"]').fill('Pass123!').catch(async () => {});
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:827:14
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-8541e-expired-password-reset-link\error-context.md
+
+  28) Test_Script_JS_Code\GeneratedTest.spec.js:844:1 ΓÇ║ TC028 - Retain user role permissions correctly across new login session 
+
+    Error: page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+    Call log:
+      - navigating to "", waiting until "load"
+
+
+      25 |
+      26 | async function navigateToLoginPage(page) {
+    > 27 |   await page.goto(BASE_URL);
+         |              ^
+      28 |   await page.locator('[data-testid="login-link"]').click().catch(async () => {
+      29 |     await page.goto(`${BASE_URL}/login`).catch(async () => {
+      30 |       await page.goto(BASE_URL);
+        at navigateToLoginPage (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:27:14)
+        at login (C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:45:9)
+        at C:\Users\Manish\OneDrive\Desktop\TestPilot AI Hackathon Project\Test_Script\Test_Script_JS_Code\GeneratedTest.spec.js:851:9
+
+    Error Context: test-results\Test_Script_JS_Code-Genera-8a51a-ly-across-new-login-session\error-context.md
+
+  28 failed
+    Test_Script_JS_Code\GeneratedTest.spec.js:129:1 ΓÇ║ TC001 - Register account using valid email and required details 
+    Test_Script_JS_Code\GeneratedTest.spec.js:166:1 ΓÇ║ TC002 - Prevent registration with an already registered email 
+    Test_Script_JS_Code\GeneratedTest.spec.js:194:1 ΓÇ║ TC003 - Validate required fields during email registration 
+    Test_Script_JS_Code\GeneratedTest.spec.js:220:1 ΓÇ║ TC004 - Validate email format during registration 
+    Test_Script_JS_Code\GeneratedTest.spec.js:248:1 ΓÇ║ TC005 - Register with minimum allowed valid input lengths 
+    Test_Script_JS_Code\GeneratedTest.spec.js:276:1 ΓÇ║ TC006 - Reject registration when input exceeds maximum allowed field lengths 
+    Test_Script_JS_Code\GeneratedTest.spec.js:304:1 ΓÇ║ TC007 - Login with valid registered credentials 
+    Test_Script_JS_Code\GeneratedTest.spec.js:329:1 ΓÇ║ TC008 - Reject login with incorrect password ΓöÇ
+    Test_Script_JS_Code\GeneratedTest.spec.js:357:1 ΓÇ║ TC009 - Reject login with unregistered email ΓöÇ
+    Test_Script_JS_Code\GeneratedTest.spec.js:382:1 ΓÇ║ TC010 - Validate required fields during login 
+    Test_Script_JS_Code\GeneratedTest.spec.js:406:1 ΓÇ║ TC011 - Ensure password is masked on login screen 
+    Test_Script_JS_Code\GeneratedTest.spec.js:428:1 ΓÇ║ TC012 - Login using supported social login provider 
+    Test_Script_JS_Code\GeneratedTest.spec.js:462:1 ΓÇ║ TC013 - Handle social login cancellation by user 
+    Test_Script_JS_Code\GeneratedTest.spec.js:489:1 ΓÇ║ TC014 - Handle social login provider unavailability gracefully 
+    Test_Script_JS_Code\GeneratedTest.spec.js:513:1 ΓÇ║ TC015 - Update profile with valid information 
+    Test_Script_JS_Code\GeneratedTest.spec.js:542:1 ΓÇ║ TC016 - Validate mandatory and format rules during profile update 
+    Test_Script_JS_Code\GeneratedTest.spec.js:568:1 ΓÇ║ TC017 - Update profile using maximum allowed field lengths 
+    Test_Script_JS_Code\GeneratedTest.spec.js:596:1 ΓÇ║ TC018 - Recover password using registered email 
+    Test_Script_JS_Code\GeneratedTest.spec.js:633:1 ΓÇ║ TC019 - Reject password recovery request for unregistered email 
+    Test_Script_JS_Code\GeneratedTest.spec.js:654:1 ΓÇ║ TC020 - Handle email service failure during password recovery 
+    Test_Script_JS_Code\GeneratedTest.spec.js:681:1 ΓÇ║ TC021 - Validate password policy boundaries during reset 
+    Test_Script_JS_Code\GeneratedTest.spec.js:707:1 ΓÇ║ TC022 - Allow customer user to access customer-appropriate functions only 
+    Test_Script_JS_Code\GeneratedTest.spec.js:731:1 ΓÇ║ TC023 - Allow admin user to access admin-authorized functions 
+    Test_Script_JS_Code\GeneratedTest.spec.js:749:1 ΓÇ║ TC024 - Block customer from accessing admin-restricted URL directly 
+    Test_Script_JS_Code\GeneratedTest.spec.js:771:1 ΓÇ║ TC025 - Block unauthenticated user from accessing protected pages 
+    Test_Script_JS_Code\GeneratedTest.spec.js:796:1 ΓÇ║ TC026 - Invalidate active session after logout 
+    Test_Script_JS_Code\GeneratedTest.spec.js:820:1 ΓÇ║ TC027 - Display appropriate message for invalid or expired password reset link 
+    Test_Script_JS_Code\GeneratedTest.spec.js:844:1 ΓÇ║ TC028 - Retain user role permissions correctly across new login session 

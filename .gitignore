@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+playwright-report/
+bin/
+obj/
+.local/
+.settings/
+.vs/
+*.tmp
+*.log
