@@ -271,4 +271,4 @@ Current capabilities include:
 
 TestPilot AI is being developed as an autonomous testing product capable of understanding applications, generating tests, executing validations, and maintaining automation suites with minimal human intervention.
 
-**From requirements to execution — autonomous software testing.**
+**From requirements to execution - autonomous software testing.**
