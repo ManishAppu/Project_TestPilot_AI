@@ -1,16 +1,26 @@
-# TestPilot AI 
+# TestPilot AI
 
 ## Overview
 
-TestPilot AI is an autonomous AI-powered software testing platform that transforms Business Requirements Documents (BRDs) into executable automated tests.
+TestPilot AI is an autonomous AI-powered software testing platform that transforms Business Requirement Documents (BRDs) into executable automated tests.
 
-The current implementation uses AI Agents to understand requirements from a BRD, generate test cases, create execution plans, dynamically generate Playwright automation scripts, and execute those tests automatically using UiPath workflows.
+The platform automates the complete software testing lifecycle including requirement understanding, test case generation, execution planning, automation script generation, test execution, and report generation.
 
 The solution combines AI Agents, UiPath Maestro orchestration, UiPath RPA workflows, and Playwright automation into a single end-to-end testing framework.
 
 ---
 
-## Architecture Flow
+# Project Description
+
+Traditional software testing involves multiple manual activities including requirement analysis, test case creation, automation script development, execution, and report generation.
+
+TestPilot AI addresses this challenge by automatically converting business requirements into executable automated tests with minimal human intervention.
+
+The platform demonstrates how Agentic AI, orchestration, and RPA can work together to create autonomous software testing workflows.
+
+---
+
+# Architecture Flow
 
 ```text
 Business Requirements Document (BRD)
@@ -34,7 +44,7 @@ Business Requirements Document (BRD)
 
 ---
 
-## Key Features
+# Key Features
 
 * BRD understanding and requirement extraction using AI.
 * Automatic functional test case generation.
@@ -46,7 +56,7 @@ Business Requirements Document (BRD)
 
 ---
 
-## Repository Structure
+# Repository Structure
 
 ```text
 TESTPILOT AI HACKATHON PROJECT
@@ -90,9 +100,37 @@ TESTPILOT AI HACKATHON PROJECT
 
 ---
 
-## Components
+# UiPath Components Used
 
-### Requirement Analysis Agent
+The solution was built using the following UiPath components:
+
+* UiPath Agent Builder
+* UiPath Maestro
+* UiPath Studio
+* UiPath Orchestrator
+* UiPath AI Agents
+* UiPath RPA Workflows
+* PDF Extraction Activities
+* PowerShell Integration
+* Playwright Integration
+
+---
+
+# Agent Type
+
+TestPilot AI uses:
+
+* Low-Code Agents (UiPath Agent Builder)
+* Maestro Orchestration
+* UiPath Studio Workflows
+
+Current implementation does not use Coded Agents.
+
+---
+
+# Components
+
+## Requirement Analysis Agent
 
 Understands the BRD and extracts:
 
@@ -102,7 +140,7 @@ Understands the BRD and extracts:
 * Validation rules
 * Application modules
 
-### Test Case Generator Agent
+## Test Case Generator Agent
 
 Generates:
 
@@ -111,9 +149,9 @@ Generates:
 * Validation scenarios
 * Boundary conditions
 
-### Playwright Execution Planner Agent
+## Playwright Execution Planner Agent
 
-Creates a standardized execution plan containing:
+Creates standardized execution plans containing:
 
 * Test data
 * Execution steps
@@ -121,11 +159,11 @@ Creates a standardized execution plan containing:
 * Expected results
 * Dependencies
 
-### Playwright Script Generator Agent
+## Playwright Script Generator Agent
 
 Generates executable Playwright `.spec.js` scripts dynamically from execution plans.
 
-### UiPath RPA Workflows
+## UiPath RPA Workflows
 
 Responsible for:
 
@@ -134,13 +172,13 @@ Responsible for:
 * Playwright execution
 * Report generation
 
-### UiPath Maestro
+## UiPath Maestro
 
 Acts as the orchestration layer coordinating all AI agents and workflows.
 
 ---
 
-## Technologies Used
+# Technologies Used
 
 * UiPath Maestro
 * UiPath AI Agents
@@ -155,7 +193,55 @@ Acts as the orchestration layer coordinating all AI agents and workflows.
 
 ---
 
-## Current Scope
+# Setup Instructions
+
+## Prerequisites
+
+* UiPath Automation Cloud account
+* UiPath Studio installed
+* Node.js installed
+* Playwright installed
+
+## Installation
+
+1. Clone the repository.
+2. Import the `.nupkg` packages into UiPath Orchestrator.
+3. Deploy the AI Agents using Agent Builder.
+4. Publish the Maestro process.
+5. Install Playwright dependencies:
+
+```bash
+npm install
+npx playwright install
+```
+
+6. Configure the test execution folder path.
+7. Upload a BRD PDF.
+8. Execute the Maestro process.
+
+## Execution Flow
+
+```text
+BRD
+ ↓
+Requirement Agent
+ ↓
+Test Case Agent
+ ↓
+Execution Planner
+ ↓
+Playwright Generator
+ ↓
+RPA Workflow
+ ↓
+Playwright Execution
+ ↓
+HTML Report
+```
+
+---
+
+# Current Scope
 
 Current capabilities include:
 
@@ -168,9 +254,9 @@ Current capabilities include:
 
 ---
 
-## Future Enhancements
+# Future Enhancements
 
-* Understand applications directly from an application URL.
+* Understand applications directly from application URLs.
 * Automatically crawl web applications and discover workflows.
 * Generate larger test suites through batching techniques.
 * Support API testing.
@@ -181,9 +267,8 @@ Current capabilities include:
 
 ---
 
-## Vision
+# Vision
 
 TestPilot AI is being developed as an autonomous testing product capable of understanding applications, generating tests, executing validations, and maintaining automation suites with minimal human intervention.
 
-
-From requirements to execution - autonomous software testing.
+**From requirements to execution — autonomous software testing.**
